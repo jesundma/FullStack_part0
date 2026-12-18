@@ -51,5 +51,3 @@ sequenceDiagram
 5. Selain hakee CSS-tyylitiedoston ja JavaScript-tiedoston.
 6. JavaScript hakee päivitetyt muistiinpanot palvelimelta.
 7. Selain näyttää muistiinpanoluettelon, jossa uusi muistiinpano on mukana.
-
-Kaavio koskee perinteistä `/notes`-versiota, ei `/spa`-versiota. Mermaid-syntaksin komennot sekä HTTP-menetelmät ja verkko-osoitteet on säilytetty alkuperäisessä muodossaan, jotta kaavio toimii oikein.
